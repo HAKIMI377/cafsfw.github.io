@@ -1,0 +1,192 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+header {
+    background-color: #0c0a3e;
+}
+/* The Website Logo*/
+#ShopDz {
+    width: 50px;
+    height: 50px;
+}
+/* The Vdieo 🎞*/
+#video {
+    width: 500px;
+    height: 500px;
+    border-radius: 15px;
+    margin-left: 250px;
+    margin-top: 50px;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25); /* soft shadow */
+    transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease;
+}
+
+/* Hover effect */
+#video:hover {
+    transform: scale(1.03); /* slight zoom */
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35); /* deeper shadow */
+    filter: brightness(1.05); /* subtle brightness boost */
+}
+
+/* Common styles for all images */
+#img1, #img2, #img3 {
+    width: 200px;
+    height: 200px;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border 0.3s ease;
+    border: 2px solid transparent; /* initial invisible border */
+}
+
+/* Hover effect for all images */
+#img1:hover,
+#img2:hover,
+#img3:hover {
+    transform: scale(1.05); /* slight zoom */
+    border: 2px solid #7b1e7a; /* smooth black border */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25); /* soft shadow */
+}
+
+/* All The imgs 🖼*/
+div.imgs {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-left: 15px;
+    margin-top: -500px;
+    width: 220px;
+}
+/* The Name of the product Section */
+div.informationsection {
+    margin-top: -650px;
+    font-family: Rubik;
+    font-weight: bold;
+    margin-right: 50px;
+    font-size: 40px;
+}
+/* The Horizontal line */
+hr {
+    width: 475px;
+    margin-right: 50px;
+}
+/* The price */
+div.Price {
+    font-family: Rubik;
+    font-size: 30px;
+    margin-right: 250px;
+}
+/* Hr 2 */
+hr.two {
+    width: 475px;
+    margin-right: 50px;
+}
+/* The Dive Button */
+div.Buybutton {
+    margin-left: 825px;
+}
+/* The Button */
+button {
+    position: relative;
+    padding: 14px 32px;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.4px;
+    color: #fff;
+    background: linear-gradient(135deg, #0c0a3e, #7b1e7a);
+    border: none;
+    border-radius: 999px; /* pill shape */
+    cursor: pointer;
+    box-shadow:
+        0 10px 30px rgba(99, 102, 241, 0.35),
+        inset 0 1px 1px rgba(255, 255, 255, 0.25);
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        filter 0.2s ease;
+        width: 475px;
+}
+
+/* ✨ Hover */
+button:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.05);
+    box-shadow:
+        0 18px 45px rgba(99, 102, 241, 0.45),
+        inset 0 1px 1px rgba(255, 255, 255, 0.3);
+}
+
+/* 🔥 Active (Pressed) */
+button:active {
+    transform: translateY(1px) scale(0.98);
+    box-shadow:
+        0 6px 18px rgba(99, 102, 241, 0.4),
+        inset 0 2px 4px rgba(0, 0, 0, 0.25);
+}
+
+/* 🧠 Focus (Accessibility) */
+.modern-btn:focus-visible {
+    outline: none;
+    box-shadow:
+        0 0 0 4px rgba(99, 102, 241, 0.35),
+        0 10px 30px rgba(99, 102, 241, 0.4);
+}
+.WebsiteImages {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+#ShopDz {
+    width: 140px; /* adjust size if needed */
+    height: auto;
+    cursor: pointer;
+    filter: drop-shadow(0 6px 15px rgba(0, 0, 0, 0.25));
+    transition: 
+        transform 0.3s ease,
+        filter 0.3s ease;
+}
+
+/* Hover effect ✨ */
+#ShopDz:hover {
+    transform: scale(1.08);
+    filter: drop-shadow(0 12px 30px rgba(0, 0, 0, 0.35));
+}
+footer {
+    background-color:#0c0a3e ;
+    margin-top:510px;
+    height: 200px;
+    color: #f9564f;
+    font-family: Rubik;
+    padding: 20px;
+}
+h1.dc2f02 {
+    color: #f9564f;
+    font-family: Rubik;
+    text-align: center;
+}
+span.phonenumber {
+    color: #f3c677;
+}
+span.phonenumber:hover {
+    text-decoration: underline;
+    text-decoration-color: #f9564f;
+    transition: 0.5s;
+}
+span.email {
+    color: #f3c677;
+}
+span.email:hover {
+    text-decoration: underline;
+    text-decoration-color: #f9564f;
+    transition: 0.5s;
+}
+span.instagarm {
+    color: #f3c677;
+}
+span.instagarm:hover {
+    text-decoration: underline;
+    text-decoration-color: #f9564f;
+    transition: 0.5s;
+}
